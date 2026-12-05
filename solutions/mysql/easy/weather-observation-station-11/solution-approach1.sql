@@ -6,7 +6,7 @@
 -- Platform    HackerRank
 -- Language    mysql
 -- Status      Accepted
--- Submitted   2026-12-05, 09:51 a.m.
+-- Submitted   2026-12-05, 09:52 a.m.
 -- ──────────────────────────────────────────────────
 
 /*
