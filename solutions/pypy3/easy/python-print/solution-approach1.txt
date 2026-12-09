@@ -6,11 +6,11 @@
 # Platform    HackerRank
 # Language    pypy3
 # Status      Accepted
-# Submitted   2026-12-09, 09:27 p.m.
+# Submitted   2026-12-09, 09:29 p.m.
 # ──────────────────────────────────────────────────
 
 if __name__ == '__main__':
     n = int(input())
     
 for i in range(1,n+1):
-    print(i, end = "")
+    print(i,end="")
