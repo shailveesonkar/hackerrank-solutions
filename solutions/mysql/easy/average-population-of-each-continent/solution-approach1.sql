@@ -6,7 +6,7 @@
 -- Platform    HackerRank
 -- Language    mysql
 -- Status      Accepted
--- Submitted   2026-12-28, 10:29 p.m.
+-- Submitted   2026-12-28, 10:36 p.m.
 -- ──────────────────────────────────────────────────
 
 SELECT COUNTRY.CONTINENT, FLOOR(AVG(CITY.POPULATION))
